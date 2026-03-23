@@ -34,6 +34,7 @@ En Windows y Linux, para ejecutar el servidor es necesario indicar:
 
 * El puerto en el que se ejecutará
 * El nombre de la carpeta que contiene las imágenes (ubicada en la raíz del proyecto)
+* El template para la pagina web que se mostrará en el navegador template.tmpl
 
 Ejemplo en Linux:
 
